@@ -73,15 +73,6 @@ I recently graduated from the Faculty of Information Technology, **King Mongkut'
 
 ---
 
-## 🎓 Education
-
-| Degree | Institution | Year | GPA |
-|---|---|---|---|
-| B.Sc. Information Technology | King Mongkut's Institute of Technology Ladkrabang (KMITL) | 2022–2026 | 2.99 |
-| High School Diploma (Science-Math) | Assumption Samutprakarn School | 2019–2022 | — |
-
----
-
 ## 📜 Certifications
 
 - 🏅 **AWS** – Cloud Developing Training Badge *(2025)*
@@ -89,16 +80,10 @@ I recently graduated from the Faculty of Information Technology, **King Mongkut'
 
 ---
 
-## 🌟 Soft Skills
-
-`Fast Learner` `Problem-Solving` `Teamwork` `Analytical Thinking` `Adaptability`
-
----
-
 ## 🌐 Languages
 
-- 🇹🇭 Thai — Native
-- 🇬🇧 English — Fair
+- Thai — Native
+- English — Fair
 
 ---
 
