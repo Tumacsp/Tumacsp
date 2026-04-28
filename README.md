@@ -47,9 +47,10 @@ I recently graduated from the Faculty of Information Technology, **King Mongkut'
 ![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-FF0000?style=flat-square&logo=huawei&logoColor=white)
 
 ### Database
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
+![ORM](https://img.shields.io/badge/ORM-Django%20%7C%20Prisma-FF2D20?style=flat-square)
 ---
 
 ## 📜 Certifications
