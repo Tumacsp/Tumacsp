@@ -2,7 +2,7 @@
   Hi 👋 I'm <strong>Nuntapong Visasmongkolchai</strong>
 </h1>
 
-<h3 align="center">Full-Stack Web Developer · Bangkok, Thailand 🇹🇭</h3>
+<h3 align="center">Full-Stack Web Developer · Bangkok, Thailand </h3>
 
 <p align="center">
   <a href="mailto:tumacsp@gmail.com">
