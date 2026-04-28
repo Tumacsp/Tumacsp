@@ -52,27 +52,6 @@ I recently graduated from the Faculty of Information Technology, **King Mongkut'
 
 ---
 
-## 💼 Experience
-
-### 🎬 CHAYA PICTURES Co., Ltd — System Analyst & Developer (Intern)
-> *April 2025 – June 2025*
-
-- Built a full-stack **Leave Management System** using **Next.js** and **Django** with REST API and **LDAP authentication**
-- Improved front-end performance by exporting pages as static files for faster load times
-- Deployed the application to a development server
-
----
-
-## 🚀 Projects
-
-### 📦 Equipment Database Management System *(IT KMITL, 2025–2026)*
-
-- System Analyst & Front-end Developer for an equipment management system at KMITL
-- Designed UI flows and built **QR Code-based tracking** with REST API integration
-- Deployed using **Docker** (Next.js / TypeScript, Tailwind CSS)
-
----
-
 ## 📜 Certifications
 
 - 🏅 **AWS** – Cloud Developing Training Badge *(2025)*
