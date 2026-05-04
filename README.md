@@ -69,5 +69,4 @@ I recently graduated from the Faculty of Information Technology, **King Mongkut'
 
 <p align="center">
   <em>Open to full-time opportunities in Full-Stack Web Development 🚀</em><br/>
-  <a href="mailto:tumacsp@gmail.com">📩 Get in touch</a>
 </p>
